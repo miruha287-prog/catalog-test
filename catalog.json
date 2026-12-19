@@ -1,17 +1,19 @@
-{
-  "id": 159,
-  "title": "Palm Angels Track Zip",
-  "category": "tops",
-  "price": 4400,
-  "old_price": 5200,
-  "status": "available",
-  "size": "M",
-  "fit_note": "на бирке M, сидит свободно",
-  "measurements": {
-    "length": 68,
-    "chest": 57,
-    "sleeve": 64
-  },
-  "photos": ["159.jpg"],
-  "post_url": "https://t.me/mirikstockX/159"
-}
+[
+  {
+    "id": 159,
+    "title": "Palm Angels Track Zip",
+    "category": "tops",
+    "price": 4400,
+    "old_price": 5200,
+    "status": "available",
+    "size": "M",
+    "fit_note": "на бирке M, сидит свободно",
+    "measurements": {
+      "length": 68,
+      "chest": 57,
+      "sleeve": 64
+    },
+    "photos": ["159.jpg"],
+    "post_url": "https://t.me/mirikstockX/159"
+  }
+]
