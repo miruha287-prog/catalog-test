@@ -9,9 +9,9 @@
     "size": "M",
     "fit_note": "на бирке M, сидит свободно",
     "measurements": {
-      "length": -,
-      "chest": -,
-      "sleeve": -
+      "length": null,
+      "chest": null,
+      "sleeve": null
     },
     "photos": ["159.jpg"],
     "post_url": "https://t.me/mirikstockX/159"
