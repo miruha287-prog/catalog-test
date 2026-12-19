@@ -997,15 +997,15 @@
     "id": 68,
     "title": "Off-white Hoodie",
     "category": "tops",
-    "price": 3800,
-    "old_price": null,
-    "status": "available",
+    "price": 3300,
+    "old_price": 4000,
+    "status": "Reserved",
     "size": "XXS",
-    "fit_note": "",
+    "fit_note": "Факт Хс.Отличное состояние",
     "measurements": {
-      "length": null,
-      "chest": null,
-      "sleeve": null
+      "length": 57,
+      "chest": 61,
+      "sleeve": 81
     },
     "photos": [
       "68.jpg",
