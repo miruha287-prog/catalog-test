@@ -150,7 +150,7 @@
   {
     "id": 197,
     "title": "Burberry Arthur",
-    "category": "footwearмм",
+    "category": "footwear",
     "price": 7000,
     "old_price": null,
     "status": "available",
@@ -325,7 +325,7 @@
     "price": 2900,
     "old_price": null,
     "status": "available",
-    "size": "S.SЯДЕТ",
+    "size": "S",
     "fit_note": "М",
     "measurements": {
       "length": null,
@@ -344,7 +344,7 @@
     "price": 3200,
     "old_price": null,
     "status": "available",
-    "size": "S.SЯДЕТ",
+    "size": "S",
     "fit_note": "М",
     "measurements": {
       "length": null,
