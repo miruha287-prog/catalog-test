@@ -99,7 +99,7 @@
     "price": 7000,
     "old_price": null,
     "status": "available",
-    "size": "",
+    "size": "1",
     "fit_note": "",
     "measurements": {
       "length": null,
@@ -118,7 +118,7 @@
     "price": 7400,
     "old_price": null,
     "status": "available",
-    "size": "",
+    "size": "37",
     "fit_note": "",
     "measurements": {
       "insole": null
